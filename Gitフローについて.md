@@ -9,8 +9,8 @@
 => リリース作業へ
 
 # バグフィックスバージョンを直す場合
-1. masterブランチをチェックアウトし開発する。(hotfix_test_bug_fix)
-2. 開発が完了後、hotfix_test_bug_fixをプッシュし、masterにプルリク投げる。別の開発者がレビューを行いマージする
+1. masterブランチをチェックアウトし開発する。(v0.1.1_hotfix_test_bug_fix)
+2. 開発が完了後、v0.1.1_hotfix_test_bug_fixをプッシュし、masterにプルリク投げる。別の開発者がレビューを行いマージする
 3. masterブランチにマージする
 
 => リリース作業へ
