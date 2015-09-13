@@ -1,10 +1,11 @@
-# 入る
+# ローカル
+### 入る
 ```
 psql -l
 psql postgres
 ```
 
-# 見る
+### 見る
 ```
 # 一覧
 \d;
@@ -16,14 +17,21 @@ psql postgres
 \d bots;
 ```
 
-# 作る
+### 作る
 ```
 # ユーザ
 create role root with login password 'password' superuser;
 bashから：createuser -P -s root を実行後、パスワードを2度入力
 ```
 
-# クエリプラン
+### クエリプラン
 ```
 explain analyze select * from bots;
+```
+
+# 本番
+
+### 入る
+```
+heroku pg:psql --app harmox DATABASE
 ```
