@@ -30,6 +30,7 @@ explain analyze select * from bots;
 ```
 
 # 本番
+https://postgres.heroku.com/databases/harmox-database
 
 ### 入る
 ```
